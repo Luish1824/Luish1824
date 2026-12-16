@@ -1,6 +1,6 @@
 #  Olá! Eu sou Luis Henrique
 
-###  Desenvolvedor Front-end em formação
+### 💻 Desenvolvedor Front-end em formação
 
 Sou estudante de desenvolvimento web, interessado em criar interfaces modernas, responsivas e funcionais.
 
@@ -8,7 +8,7 @@ Atualmente, estou aprimorando meus conhecimentos em Front-end, explorando novas 
 
 ---
 
-##  Tecnologias e ferramentas
+## 🚀 Tecnologias e ferramentas
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -29,9 +29,9 @@ Sistema desenvolvido para modernizar a gestão de bibliotecas escolares, reduzir
 
 **Principais funcionalidades:**
 
--  **Administrador:** gerenciamento de escolas e bibliotecários, com painel de indicadores.
--  **Bibliotecário:** cadastro e gerenciamento de alunos e livros, empréstimos, suspensões, devoluções e histórico.
--  **Aluno:** consulta ao histórico de livros e empréstimos, solicitação de devoluções e prorrogação de prazos.
+- 🏫 **Administrador:** gerenciamento de escolas e bibliotecários, com painel de indicadores.
+- 📖 **Bibliotecário:** cadastro e gerenciamento de alunos e livros, empréstimos, suspensões, devoluções e histórico.
+- 👨‍🎓 **Aluno:** consulta ao histórico de livros e empréstimos, solicitação de devoluções e prorrogação de prazos.
 
 **Tecnologias utilizadas:**
 
@@ -44,9 +44,9 @@ Sistema desenvolvido para modernizar a gestão de bibliotecas escolares, reduzir
 
 ---
 
-##  Outros projetos
+## 💡 Outros projetos
 
-###  Sistema Gerenciador de Games
+### 🎮 Sistema Gerenciador de Games
 
 Sistema desenvolvido em Node.js para gerenciamento de equipes de eSports.
 
@@ -59,7 +59,7 @@ Sistema desenvolvido em Node.js para gerenciamento de equipes de eSports.
 
 [🔗 Acessar repositório](https://github.com/Luish1824/Sistema-Gerenciador-de-Games)
 
-###  Formulário de Inscrição
+### 📝 Formulário de Inscrição
 
 Interface responsiva de inscrição para o Programa Trilhas Inova, desenvolvida em dupla.
 
@@ -74,7 +74,7 @@ Interface responsiva de inscrição para o Programa Trilhas Inova, desenvolvida 
 
 ---
 
-##  Atualmente estudando
+## 📚 Atualmente estudando
 
 - React com TypeScript.
 - Desenvolvimento de interfaces responsivas.
@@ -83,11 +83,13 @@ Interface responsiva de inscrição para o Programa Trilhas Inova, desenvolvida 
 
 ---
 
-##  Meu objetivo
+## 🎯 Meu objetivo
 
 Continuar evoluindo como desenvolvedor, fortalecendo meus fundamentos de programação e construindo projetos que contribuam para meu crescimento profissional.
 
 ---
+
+## 📫 Vamos nos conectar?
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/luis-henrique-2858383b5/)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Luish1824)
